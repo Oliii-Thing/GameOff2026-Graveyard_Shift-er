@@ -1,0 +1,13 @@
+CREDITS AND ASSET LICENCES
+
+FONTS
+
+Tiny5
+Creator: The Tiny5 Project Authors
+Source: https://github.com/Gissio/font_tiny5
+Licence: SIL Open Font Licence 1.1
+
+SOUND EFFECTS
+
+All sound effects were made using jsfxr.
+Tool: https://sfxr.me/
